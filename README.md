@@ -36,6 +36,7 @@ Tools that use AI agents, natural language, or AI-assisted workflows to help cre
 - [Testsigma](https://testsigma.com) - GenAI-powered codeless test automation platform.
 - [TestCraft](https://www.perfecto.io/testcraft) - Codeless Selenium-based test automation tool.
 - [Virtuoso](https://www.virtuoso.qa) - AI-assisted test automation platform using natural language.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ---
 
