@@ -132,6 +132,7 @@ Tools that use AI-assisted workflows for API testing, backend validation, contra
 Open-source tools related to AI-assisted testing, browser agents, self-healing automation, or AI-powered QA workflows.
 
 - [Healenium](https://github.com/healenium/healenium) - Open-source self-healing library for Selenium-based tests.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare two n8n test missions with fixed observations and inspect which step changed.
 - [Vibium](https://github.com/VibiumDev/vibium) - Browser automation for AI agents and humans.
 - [Browser Use](https://github.com/browser-use/browser-use) - Python library for AI agents that interact with browsers.
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) - AI browser automation tool for browser-based workflows.
